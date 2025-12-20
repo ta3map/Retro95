@@ -20,7 +20,8 @@ entry {
   border-image-slice: 2 2 2 2;
   border-radius: 0px;
   box-shadow: none;
-  background-color: @bg_bright; }
+  background-color: @bg_bright;
+  font-family: "Fixedsys Excelsior", monospace; }
   entry:disabled {
     background-color: @bg_color;
     color: @text_color;

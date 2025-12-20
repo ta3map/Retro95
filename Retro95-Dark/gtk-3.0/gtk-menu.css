@@ -20,7 +20,8 @@ window > menu {
   box-shadow: none;
   background-color: @bg_bright;
   color: @text_color;
-  -gtk-icon-style: regular }
+  -gtk-icon-style: regular;
+  font-family: "Fixedsys Excelsior", monospace; }
 
 /* NOTE: Menu border styling is moved to client side decorations. See gtk-window.css for menu border styling. */
 menu {
@@ -28,7 +29,8 @@ menu {
   color: @menu_text_color;
   text-shadow: none;
   -gtk-icon-shadow: none;
-  -gtk-icon-style: regular }
+  -gtk-icon-style: regular;
+  font-family: "Fixedsys Excelsior", monospace; }
   menu menuitem {
     padding: 3px 2px;
     background-color: transparent; }
@@ -47,7 +49,8 @@ menubar,
   background-color: @menu_bg_color;
   color: @menu_text_color;
   text-shadow: none;
-  -gtk-icon-shadow: none; }
+  -gtk-icon-shadow: none;
+  font-family: "Fixedsys Excelsior", monospace; }
   menubar menuitem {
     padding: 0px 6px;
     min-height:20px; }

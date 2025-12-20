@@ -13,7 +13,8 @@
   margin: 0px;
   padding: 0px;
   min-height: 16px;
-  min-width: 16px; }
+  min-width: 16px;
+  font-family: "Fixedsys Excelsior", monospace; }
   .titlebar button label  {
     padding-left: 4px;
     padding-right: 4px; }

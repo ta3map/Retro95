@@ -24,7 +24,8 @@ button {
   border-left-color: @border_bright;
   border-bottom-color: @border_dark;
   background-color: @button_bg_color;
-  box-shadow: inset -1px -1px @border_shade, inset 1px 1px @border_light; }
+  box-shadow: inset -1px -1px @border_shade, inset 1px 1px @border_light;
+  font-family: "Fixedsys Excelsior", monospace; }
   button:hover {
     -gtk-icon-effect: highlight; }
   button:active,

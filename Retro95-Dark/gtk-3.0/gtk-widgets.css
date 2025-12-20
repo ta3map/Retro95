@@ -33,7 +33,8 @@
   outline-width: 0px;
   outline-offset: 0px;
   outline-color: transparent;
-  outline-style: none; }
+  outline-style: none;
+  font-family: "Fixedsys Excelsior", monospace; }
 
 .background {
   background-color: @theme_bg_color;

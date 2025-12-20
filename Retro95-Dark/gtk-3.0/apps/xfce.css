@@ -34,7 +34,8 @@ XfdesktopIconView.view {
   box-shadow: none;
   border: 1px solid @border_dark;
   border-image: url("../buttons/dialog_button_normal.png");
-  border-image-slice: 1 1 1 1; }
+  border-image-slice: 1 1 1 1;
+  font-family: "Fixedsys Excelsior", monospace; }
   .xfce4-panel .vertical .tasklist .toggle label {
     margin-top: -7px; }
   .xfce4-panel:not(.vertical) .tasklist .toggle label {
