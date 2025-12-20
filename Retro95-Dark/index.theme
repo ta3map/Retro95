@@ -1,0 +1,13 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Retro95-Dark
+Type=X-GNOME-Metatheme
+Comment=A dark retro theme with Windows from 1995.
+
+[X-GNOME-Metatheme]
+GtkTheme=Retro95-Dark
+MetacityTheme=Retro95-Dark
+IconTheme=Retro95-Dark
+CursorTheme=Chicago95_Cursor_White
+CursorSize=32
+

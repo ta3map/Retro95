@@ -1,0 +1,17 @@
+#XfceNotifyWindow {
+  background-color: #1f1f1f;
+  color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+#XfceNotifyWindow:hover {
+  border: 1px solid #3a3a3a;
+}
+
+#XfceNotifyWindow progressbar trough {
+  padding: 2px;
+}
+
+

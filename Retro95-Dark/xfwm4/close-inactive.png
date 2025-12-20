@@ -1,0 +1,38 @@
+/* XPM */
+static const char *close_inactive[] = {
+/* columns rows colors chars-per-pixel */
+"21 22 10 1 ",
+"  c black",
+". c #101010",
+"X c gray13",
+"o c #313131",
+"O c gray26",
+"+ c gray32",
+"@ c gray39",
+"# c gray45",
+"$ c gray62",
+"% c None",
+/* pixels */
+"%%%%%%%%%%%%%%%%%%%%%",
+"%%%%%%%%%%%%%%%%%%%%%",
+"XXXXXXXXXXXXXXXXXXXXX",
+"XXXXXXXXXXXXXXXXXXXXX",
+"XX############XXXXXXX",
+"XX#$$$$$$$$$$$ XXXXXX",
+"XX#$ oooooooo$ XXXXXX",
+"XX#$o@@++OOo#$ XXXXXX",
+"XX#$o@++OOoo#$ XXXXXX",
+"XX#$o++OOooX#$ XXXXXX",
+"XX#$o+OOooXX#$ XXXXXX",
+"XX#$oOOooXX.#$ XXXXXX",
+"XX#$oOooXX..#$ XXXXXX",
+"XX#$oooXX.. #$ XXXXXX",
+"XX#$o########$ XXXXXX",
+"XX#$$$$$$$$$$$ XXXXXX",
+"XXX            XXXXXX",
+"XXXXXXXXXXXXXXXXXXXXX",
+"XXXXXXXXXXXXXXXXXXXXX",
+"XXXXXXXXXXXXXXXXXXXXX",
+"%%%%%%%%%%%%%%%%%%%%%",
+"%%%%%%%%%%%%%%%%%%%%%"
+};

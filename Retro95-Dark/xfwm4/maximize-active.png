@@ -1,0 +1,38 @@
+/* XPM */
+static const char *maximize_active[] = {
+/* columns rows colors chars-per-pixel */
+"17 22 10 1 ",
+"  c black",
+". c #101010",
+"X c gray13",
+"o c #313131",
+"O c gray26",
+"+ c gray32",
+"@ c gray39",
+"# c gray45",
+"$ c gray62",
+"% c None",
+/* pixels */
+"%%%%%%%%%%%%%%%%%",
+"%%%%%%%%%%%%%%%%%",
+"ooooooooooooooooo",
+"ooooooooooooooooo",
+"oo############ooo",
+"oo#$$$$$$$$$$$ oo",
+"oo#$ oooo$ooo$ oo",
+"oo#$o@@++$Oo#$ oo",
+"oo#$o@++O$oo#$ oo",
+"oo#$o++OO$oX#$ oo",
+"oo#$o+OOo$XX#$ oo",
+"oo#$$$$$$$X.#$ oo",
+"oo#$oOooXX..#$ oo",
+"oo#$oooXX.. #$ oo",
+"oo#$o########$ oo",
+"oo#$$$$$$$$$$$ oo",
+"ooo            oo",
+"ooooooooooooooooo",
+"ooooooooooooooooo",
+"ooooooooooooooooo",
+"%%%%%%%%%%%%%%%%%",
+"%%%%%%%%%%%%%%%%%"
+};

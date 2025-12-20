@@ -1,0 +1,30 @@
+/* XPM */
+static const char *title_1_inactive[] = {
+/* columns rows colors chars-per-pixel */
+"1 22 2 1 ",
+"  c black",
+". c gray13",
+/* pixels */
+" ",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+".",
+" "
+};

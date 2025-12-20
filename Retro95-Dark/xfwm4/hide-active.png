@@ -1,0 +1,38 @@
+/* XPM */
+static const char *hide_active[] = {
+/* columns rows colors chars-per-pixel */
+"21 22 10 1 ",
+"  c black",
+". c #101010",
+"X c gray13",
+"o c #313131",
+"O c gray26",
+"+ c gray32",
+"@ c gray39",
+"# c gray45",
+"$ c gray62",
+"% c None",
+/* pixels */
+"%%%%%%%%%%%%%%%%%%%%%",
+"%%%%%%%%%%%%%%%%%%%%%",
+"ooooooooooooooooooooo",
+"ooooooooooooooooooooo",
+"oooooo############ooo",
+"oooooo#$$$$$$$$$$$ oo",
+"oooooo#$ oooooooo$ oo",
+"oooooo#$o@@++OOo#$ oo",
+"oooooo#$o@++OOoo#$ oo",
+"oooooo#$$$$$$$$$$$ oo",
+"oooooo#$o+OOooXX#$ oo",
+"oooooo#$$$$$$$$$$$ oo",
+"oooooo#$oOooXX..#$ oo",
+"oooooo#$oooXX.. #$ oo",
+"oooooo#$o########$ oo",
+"oooooo#$$$$$$$$$$$ oo",
+"ooooooo            oo",
+"ooooooooooooooooooooo",
+"ooooooooooooooooooooo",
+"ooooooooooooooooooooo",
+"%%%%%%%%%%%%%%%%%%%%%",
+"%%%%%%%%%%%%%%%%%%%%%"
+};
