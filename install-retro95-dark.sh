@@ -43,6 +43,15 @@ esac
 echo "installed: $DEST_DIR"
 echo "installed: $ICON_DEST_DIR"
 
+CURRENT_THEME=$(xfconf-query -c xsettings -p /Net/ThemeName 2>/dev/null || echo "")
+CURRENT_ICON_THEME=$(xfconf-query -c xsettings -p /Net/IconThemeName 2>/dev/null || echo "")
+
+if [ "$CURRENT_THEME" = "Retro95-Dark" ]; then
+  xfconf-query -c xsettings -p /Net/ThemeName -t string -s Adwaita 2>/dev/null || true
+  xfconf-query -c xfwm4 -p /general/theme -t string -s Adwaita 2>/dev/null || true
+  sleep 0.5
+fi
+
 xfconf-query -c xsettings -p /Net/ThemeName -t string -s Retro95-Dark --create 2>/dev/null || true
 xfconf-query -c xsettings -p /Net/IconThemeName -t string -s Retro95-Dark --create 2>/dev/null || true
 xfconf-query -c xsettings -p /Gtk/ApplicationPreferDarkTheme -t bool -s true --create 2>/dev/null || true

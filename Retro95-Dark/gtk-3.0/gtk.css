@@ -10,52 +10,78 @@
 /* Do not remove */
 
 /* default color scheme */
-@define-color bg_color #2b2b2b;
-@define-color fg_color #e6e6e6;
-@define-color panel_fg_color #e6e6e6;
-@define-color panel_fg_color_bright #ffffff;
-@define-color base_color #1e1e1e;
-@define-color text_color #e6e6e6;
-@define-color text_color_light #505050;
-@define-color selected_bg_color #008080; /* Windows Theme: hilight */
-@define-color selected_fg_color #ffffff; /* Windows Theme: hilighttext */
-@define-color selected_inactive_bg_color #4a4a4a;
-@define-color selected_inactive_fg_color #505050;
-@define-color tooltip_bg_color #1f1f1f;
-@define-color tooltip_bg_shade #cfcfcf;
-@define-color tooltip_fg_color #ffffff;
-@define-color bg_bright #3a3a3a;
-@define-color bg_shade #232323;
-@define-color bg_dark #151515;
-@define-color border_color #2b2b2b;
-@define-color border_bright #3a3a3a;
-@define-color border_light #2f2f2f;
-@define-color border_dark #000000; /* Windows Theme: buttondkshadow */
-@define-color border_shade #1a1a1a;
-@define-color border_shade_dark #0a0a0a;
-@define-color outline_color #000000;
+
+/* Base color palette */
+@define-color color_black #000000;
+@define-color color_accent_teal #008080;
+@define-color color_accent_teal_alt #008081;
+@define-color color_gray_darkest #0A0A0A;
+@define-color color_gray_darker #151515;
+@define-color color_gray_dark #1A1A1A;
+@define-color color_gray_base #1E1E1E;
+@define-color color_gray_base_alt #1F1F1F;
+@define-color color_gray_shade #232323;
+@define-color color_gray_bg #2B2B2B;
+@define-color color_gray_light #2F2F2F;
+@define-color color_gray_bright #3A3A3A;
+@define-color color_gray_inactive #4A4A4A;
+@define-color color_success #53D013;
+@define-color color_gray_text_light #606060;
+@define-color color_error #CC0000;
+@define-color color_gray_tooltip #CFCFCF;
+@define-color color_gray_text #E6E6E6;
+@define-color color_warning #F57600;
+@define-color color_rubberband #FF7F7F;
+@define-color color_error_bg #FFCCCC;
+@define-color color_warning_bg #FFEDCC;
+@define-color color_info_bg #FFFFE1;
+@define-color color_white #FFFFFF;
+
+/* Theme color definitions */
+@define-color bg_color @color_gray_bg;
+@define-color fg_color @text_color;
+@define-color panel_fg_color @text_color;
+@define-color panel_fg_color_bright @font_bright;
+@define-color base_color @color_gray_base;
+@define-color text_color @color_gray_text;
+@define-color text_color_light @color_gray_text_light;
+@define-color selected_bg_color @color_accent_teal; /* Windows Theme: hilight */
+@define-color selected_fg_color @font_bright; /* Windows Theme: hilighttext */
+@define-color selected_inactive_bg_color @color_gray_inactive;
+@define-color selected_inactive_fg_color @text_color_light;
+@define-color tooltip_bg_color @color_gray_base_alt;
+@define-color tooltip_bg_shade @color_gray_tooltip;
+@define-color tooltip_fg_color @font_bright;
+@define-color bg_bright @color_gray_bright;
+@define-color bg_shade @color_gray_shade;
+@define-color bg_dark @color_gray_darker;
+@define-color border_color @bg_color;
+@define-color border_bright @bg_bright;
+@define-color border_light @color_gray_light;
+@define-color border_dark @color_black; /* Windows Theme: buttondkshadow */
+@define-color border_shade @color_gray_dark;
+@define-color border_shade_dark @color_gray_darkest;
+@define-color outline_color @color_black;
 @define-color font_color @text_color;
-@define-color font_bright #ffffff;
-@define-color disabled_font_shadow #3a3a3a;
-@define-color disabled_font #505050;
+@define-color font_bright @color_white;
+@define-color disabled_font_shadow @bg_bright;
+@define-color disabled_font @text_color_light;
 @define-color icon_shadow black;
 @define-color icon_shadow_bright white;
 @define-color menu_text_color @text_color; /* Windows Theme: menutext */
 @define-color menu_bg_color @bg_color;       /* Windows Theme: menu, applied to 'menu' and 'menubar' */
 @define-color button_text_color @text_color; /* Windows Theme: buttontext */
 @define-color button_bg_color @bg_color; /* Windows Theme: buttonface */
-@define-color scrollbar_trough_bg_color #1e1e1e;
+@define-color scrollbar_trough_bg_color @color_gray_base;
 @define-color scrollbar_bg_color @button_bg_color; /* Window theme: (scrollbar) buttonface */
 @define-color scrollbar_solid_color @bg_color; /* Window Theme: Scrollbar, this is only if you want the scrollbar trough solid color */
-@define-color window_title_bg_color #2f2f2f;
-@define-color window_title_text_color #ffffff;
-@define-color inactive_title_bg_color #3a3a3a;
-@define-color inactive_title_text_color #505050;
-
+@define-color window_title_bg_color @color_gray_light;
+@define-color window_title_text_color @font_bright;
+@define-color inactive_title_bg_color @bg_bright;
+@define-color inactive_title_text_color @text_color_light;
 /* dark color scheme */
 @define-color dark_bg_color @bg_color;
 @define-color dark_fg_color @fg_color;
-
 /* colormap actually used by the theme, to be overridden in other css files */
 @define-color theme_bg_color @bg_color;
 @define-color theme_fg_color @fg_color;
@@ -65,37 +91,32 @@
 @define-color theme_selected_fg_color @selected_fg_color;
 @define-color theme_tooltip_bg_color @tooltip_bg_color;
 @define-color theme_tooltip_fg_color @tooltip_fg_color;
-
 /*Nemo Desktop shadow fix*/
-@define-color desktop_item_fg #ffffff;
+@define-color desktop_item_fg @font_bright;
 @define-color desktop_item_selected_fg shade(@theme_selected_fg_color, 0.8);
 @define-color desktop_item_text_shadow alpha(black, 0.8);
-
 /* misc colors used by gtk+ */
 @define-color info_fg_color @fg_color;
-@define-color info_bg_color #ffffe1;
+@define-color info_bg_color @color_info_bg;
 @define-color warning_fg_color @fg_color;
-@define-color warning_bg_color #FFEDCC;
+@define-color warning_bg_color @color_warning_bg;
 @define-color question_fg_color @info_fg_color;
 @define-color question_bg_color @info_bg_color;
 @define-color error_fg_color @fg_color;
-@define-color error_bg_color #FFCCCC;
-@define-color link_color #008080; /* Windows Theme: hottrackingcolor */
-@define-color link_color_shadow #ffffff;
-@define-color success_color #53d013;
-@define-color warning_color #f57600;
-@define-color error_color #cc0000;
-
+@define-color error_bg_color @color_error_bg;
+@define-color link_color @color_accent_teal; /* Windows Theme: hottrackingcolor */
+@define-color link_color_shadow @font_bright;
+@define-color success_color @color_success;
+@define-color warning_color @color_warning;
+@define-color error_color @color_error;
 /* osd */
 @define-color osd_base @dark_bg_color;
 @define-color osd_fg @dark_fg_color;
 @define-color osd_bg alpha(@osd_base, 0.8);
 @define-color osd_trough_bg @selected_bg_color;
-
 /* lightdm greeter colors */
 @define-color lightdm_bg_color @dark_bg_color;
 @define-color lightdm_fg_color @dark_fg_color;
-
 /* window manager colors */
 @define-color wm_bg @titlebar_bg_color;
 @define-color wm_border_focused mix(shade(@titlebar_bg_color, 0.7), @titlebar_fg_color, 0.21);
@@ -108,13 +129,10 @@
 @define-color wm_icons_unfocused mix(@titlebar_fg_color, @titlebar_bg_color, 0.4);
 @define-color wm_icons_unfocused_prelight @selected_bg_color;
 @define-color wm_icons_unfocused_pressed shade(@selected_bg_color, 0.8);
-
 /* Terminal Text color */
 @define-color terminal_text_color @text_color;
-
 /* Progressbar bg color */
 @define-color progressbar_color @selected_bg_color;
-
 /* Notebook colors */
 @define-color notebook_label @font_color;
 @define-color notebook_label_selected @font_color;
@@ -123,23 +141,18 @@
 @define-color notebook_bg_selected @bg_color;
 @define-color notebook_bg_hover @bg_color;
 @define-color notebook_bg_arrow transparent;
-
 /* Whisker Menu Panel Button text color & size*/
 @define-color whisker_button_text @text_color;
 #whiskermenu-button label {font-size: 11px;}
-
 /* Whisker Menu side logo background color */
 @define-color whisker_menu_logo @bg_shade;
-
 /* XFCE desktop icon colours*/
-@define-color xfd_icon_backdrop #008081;
-@define-color xfd_icon_text #ffffff;
-@define-color xfd_rubberband_outline #ff7f7f;
-
+@define-color xfd_icon_backdrop @color_accent_teal_alt;
+@define-color xfd_icon_text @font_bright;
+@define-color xfd_rubberband_outline @color_rubberband;
 /* Nautilus desktop icon text colour */
 @define-color nautilus_icon_text @base_color;
 @define-color nautilus_icon_text_shadow @text_color;
-
 @import url("apps/xfce.css");
 @import url("apps/whiskermenu.css");
 @import url("apps/filechooser.css");
@@ -147,8 +160,6 @@
 @import url("apps/thunar.css");
 @import url("apps/caja.css");
 @import url("apps/nemo.css");
-
-/* Please keep these in their originial load order. */
 @import url("gtk-widgets.css");
 @import url("gtk-basic-effects.css");
 @import url("gtk-buttons.css");
@@ -165,19 +176,15 @@
 @import url("gtk-scrollbar.css");
 @import url("gtk-assistant.css");
 @import url("gtk-headerbars.css"); /* Comment out for gtk3-nocsd theme */
-/*@import url("gtk-headerbars_no-csd.css");*/ /* Uncomment for gtk3-nocsd theme */
 @import url("gtk-menu.css");
 @import url("gtk-notebooks.css");
 @import url("gtk-progressbar.css");
 @import url("gtk-popovers.css");
 @import url("gtk-titlebars.css"); /* Comment out for gtk3-nocsd theme */
-/*@import url("gtk-titlebars_no-csd.css");*/ /* Uncomment for gtk3-nocsd theme */
 @import url("gtk-toolbar.css");
 @import url("gtk-window.css");
 @import url("gtk-windowbuttons.css");
 @import url("gtk-messagedialog.css");
-
-
 
 /* @import url("apps/gnome-applications.css");
 @import url("apps/granite-widgets.css");

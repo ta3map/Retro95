@@ -70,7 +70,7 @@ For system-wide removal:
 This theme is based on:
 - **[Chicago95](https://github.com/grassmunk/Chicago95)** by Grassmunk - Original Windows 95 theme
 - **[Papirus-Dark](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)** - Icon theme (CC BY-SA 4.0 / GPL-3.0)
-- **rain-retro-modern-dark** - Window manager theme (xfwm4)
+- **[rain-retro-modern](https://github.com/GregorR/rain-retro-modern)** - Window manager theme (xfwm4)
 
 ## License
 
@@ -80,5 +80,5 @@ See [LICENSE](LICENSE) file for details.
 
 - Original Chicago95 theme: Grassmunk, AdrianoML, EMH-Mark-I
 - Papirus icon theme: Papirus Development Team
-- Window manager theme: rain-retro-modern-dark
+- Window manager theme: rain-retro-modern
 

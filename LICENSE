@@ -13,8 +13,10 @@ This theme is a derivative work based on:
    - License: CC BY-SA 4.0 / GPL-3.0
    - Source: https://github.com/PapirusDevelopmentTeam/papirus-icon-theme
 
-3. rain-retro-modern-dark Window Manager Theme
-   - Used for xfwm4 window decorations
+3. rain-retro-modern Window Manager Theme
+   - Original work by diinki
+   - License: GPL-3.0+
+   - Source: https://github.com/diinki/linux-retroism
 
 This derivative work is licensed under the same terms as the original Chicago95 theme:
 GNU General Public License v3.0 or later (GPL-3.0+)
@@ -22,6 +24,7 @@ GNU General Public License v3.0 or later (GPL-3.0+)
 See the original licenses:
 - Chicago95: https://github.com/grassmunk/Chicago95/blob/master/LICENSE
 - Papirus: https://github.com/PapirusDevelopmentTeam/papirus-icon-theme/blob/master/LICENSE
+- rain-retro-modern: https://github.com/diinki/linux-retroism/blob/master/LICENSE
 
 ---
 
