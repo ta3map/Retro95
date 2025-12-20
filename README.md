@@ -12,6 +12,23 @@ Retro95-Dark is a dark variant of the classic Windows 95 theme, featuring:
 - Fixedsys font support
 - XFCE panel and notification styling
 
+## Screenshots
+
+### Desktop Overview
+![Desktop Overview](screenshots/desktop-overview.png)
+
+### Window Manager
+![Window Manager](screenshots/window-manager.png)
+
+### GTK Applications
+![GTK Applications](screenshots/gtk-applications.png)
+
+### File Manager
+![File Manager](screenshots/file-manager.png)
+
+### Settings Panel
+![Settings Panel](screenshots/settings-panel.png)
+
 ## Installation
 
 Run the installation script from the Theme directory:
