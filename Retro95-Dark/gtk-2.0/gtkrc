@@ -1,7 +1,7 @@
 # Chicago95 by Grassmunk
 # Based on Xfce-Redmond by dbbolton
 
-gtk_color_scheme = "fg_color:#e6e6e6\nbg_color:#2b2b2b\nbase_color:#1e1e1e\ntext_color:#e6e6e6\nselected_bg_color:#008080\nselected_fg_color:#ffffff"
+gtk_color_scheme = "fg_color:#E6E6E6\nbg_color:#2B2B2B\nbase_color:#1E1E1E\ntext_color:#E6E6E6\nselected_bg_color:#008080\nselected_fg_color:#FFFFFF"
 
 ######################################
 ## original color scheme

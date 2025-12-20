@@ -1,0 +1,27 @@
+{
+  "color_black": "#000000",
+  "color_accent_teal": "#008080",
+  "color_accent_teal_alt": "#008081",
+  "color_gray_darkest": "#0A0A0A",
+  "color_gray_darker": "#151515",
+  "color_gray_dark": "#1A1A1A",
+  "color_gray_base": "#1E1E1E",
+  "color_gray_base_alt": "#1F1F1F",
+  "color_gray_shade": "#232323",
+  "color_gray_bg": "#2B2B2B",
+  "color_gray_light": "#2F2F2F",
+  "color_gray_bright": "#3A3A3A",
+  "color_gray_inactive": "#4A4A4A",
+  "color_success": "#53D013",
+  "color_gray_text_light": "#606060",
+  "color_error": "#CC0000",
+  "color_gray_tooltip": "#CFCFCF",
+  "color_gray_text": "#E6E6E6",
+  "color_warning": "#F57600",
+  "color_rubberband": "#FF7F7F",
+  "color_error_bg": "#FFCCCC",
+  "color_warning_bg": "#FFEDCC",
+  "color_info_bg": "#FFFFE1",
+  "color_white": "#FFFFFF"
+}
+

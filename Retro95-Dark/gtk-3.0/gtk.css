@@ -12,31 +12,30 @@
 /* default color scheme */
 
 /* Base color palette */
-@define-color color_black #000000;
 @define-color color_accent_teal #008080;
 @define-color color_accent_teal_alt #008081;
-@define-color color_gray_darkest #0A0A0A;
-@define-color color_gray_darker #151515;
-@define-color color_gray_dark #1A1A1A;
+@define-color color_black #000000;
+@define-color color_error #CC0000;
+@define-color color_error_bg #FFCCCC;
 @define-color color_gray_base #1E1E1E;
 @define-color color_gray_base_alt #1F1F1F;
-@define-color color_gray_shade #232323;
 @define-color color_gray_bg #2B2B2B;
-@define-color color_gray_light #2F2F2F;
 @define-color color_gray_bright #3A3A3A;
+@define-color color_gray_dark #1A1A1A;
+@define-color color_gray_darker #151515;
+@define-color color_gray_darkest #0A0A0A;
 @define-color color_gray_inactive #4A4A4A;
-@define-color color_success #53D013;
-@define-color color_gray_text_light #606060;
-@define-color color_error #CC0000;
-@define-color color_gray_tooltip #CFCFCF;
+@define-color color_gray_light #2F2F2F;
+@define-color color_gray_shade #232323;
 @define-color color_gray_text #E6E6E6;
-@define-color color_warning #F57600;
-@define-color color_rubberband #FF7F7F;
-@define-color color_error_bg #FFCCCC;
-@define-color color_warning_bg #FFEDCC;
+@define-color color_gray_text_light #606060;
+@define-color color_gray_tooltip #CFCFCF;
 @define-color color_info_bg #FFFFE1;
+@define-color color_rubberband #FF7F7F;
+@define-color color_success #53D013;
+@define-color color_warning #F57600;
+@define-color color_warning_bg #FFEDCC;
 @define-color color_white #FFFFFF;
-
 /* Theme color definitions */
 @define-color bg_color @color_gray_bg;
 @define-color fg_color @text_color;

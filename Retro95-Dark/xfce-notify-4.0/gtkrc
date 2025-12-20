@@ -1,6 +1,6 @@
 style "notify-window"
 {
-    bg[NORMAL] = "#1f1f1f"
+    bg[NORMAL] = "#1F1F1F"
     XfceNotifyWindow::border-color = "#000000"
     XfceNotifyWindow::border-radius = 10.0
     XfceNotifyWindow::border-width = 2.0
