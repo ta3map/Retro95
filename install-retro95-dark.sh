@@ -45,30 +45,30 @@ esac
 echo "installed: $DEST_DIR"
 echo "installed: $ICON_DEST_DIR"
 
-FIXEDSYS_URL="https://github.com/kika/fixedsys/releases/download/v3.02.8/FSEX302.ttf"
-FIXEDSYS_FILE="FSEX302.ttf"
+FONT_SRC_FILE="$SRC_DIR/fonts/fixedsys-excelsior-main/TTF/Fixedsys Excelsior.ttf"
+FONT_DEST_FILE="Fixedsys Excelsior.ttf"
 
 case "$FONT_DIR" in
   /usr/share/fonts/truetype )
     sudo mkdir -p "$FONT_DIR"
-    if ! fc-list | grep -q "Fixedsys Excelsior"; then
+    if [ -f "$FONT_SRC_FILE" ]; then
       echo "Installing Fixedsys Excelsior..."
-      sudo wget -q -O "$FONT_DIR/$FIXEDSYS_FILE" "$FIXEDSYS_URL"
+      sudo cp -- "$FONT_SRC_FILE" "$FONT_DIR/$FONT_DEST_FILE"
       sudo fc-cache -f
-      echo "installed: $FONT_DIR/$FIXEDSYS_FILE"
+      echo "installed: $FONT_DIR/$FONT_DEST_FILE"
     else
-      echo "Fixedsys Excelsior already installed"
+      echo "Warning: Font file not found: $FONT_SRC_FILE"
     fi
     ;;
   * )
     mkdir -p "$FONT_DIR"
-    if ! fc-list | grep -q "Fixedsys Excelsior"; then
+    if [ -f "$FONT_SRC_FILE" ]; then
       echo "Installing Fixedsys Excelsior..."
-      wget -q -O "$FONT_DIR/$FIXEDSYS_FILE" "$FIXEDSYS_URL"
+      cp -- "$FONT_SRC_FILE" "$FONT_DIR/$FONT_DEST_FILE"
       fc-cache -f
-      echo "installed: $FONT_DIR/$FIXEDSYS_FILE"
+      echo "installed: $FONT_DIR/$FONT_DEST_FILE"
     else
-      echo "Fixedsys Excelsior already installed"
+      echo "Warning: Font file not found: $FONT_SRC_FILE"
     fi
     ;;
 esac

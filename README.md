@@ -9,7 +9,7 @@ Retro95-Dark is a dark variant of the classic Windows 95 theme, featuring:
 - GTK3 and GTK2 theme support
 - XFWM4 window manager theme
 - Papirus-Dark icon theme (renamed to Retro95-Dark)
-- Fixedsys font support
+- Fixedsys Excelsior font support
 - XFCE panel and notification styling
 
 ## Screenshots
@@ -63,7 +63,7 @@ For system-wide removal:
 
 - XFCE 4.12 or later
 - GTK+ 3.22 or later
-- Fixedsys font (optional, for retro look)
+- Fixedsys Excelsior font (optional, for retro look)
 
 ## Based On
 
@@ -71,6 +71,7 @@ This theme is based on:
 - **[Chicago95](https://github.com/grassmunk/Chicago95)** by Grassmunk - Original Windows 95 theme
 - **[Papirus-Dark](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)** - Icon theme (CC BY-SA 4.0 / GPL-3.0)
 - **[rain-retro-modern](https://github.com/GregorR/rain-retro-modern)** - Window manager theme (xfwm4)
+- **[Fixedsys Excelsior](https://martyr.shop/products/fixedsys-excelsior)** - Font (by Microsoft, Darien Valentine, Kirill Pertsev, martyr—)
 
 ## License
 
@@ -81,4 +82,5 @@ See [LICENSE](LICENSE) file for details.
 - Original Chicago95 theme: Grassmunk, AdrianoML, EMH-Mark-I
 - Papirus icon theme: Papirus Development Team
 - Window manager theme: rain-retro-modern
+- Fixedsys Excelsior font: Microsoft, Darien Valentine, Kirill Pertsev, martyr—
 

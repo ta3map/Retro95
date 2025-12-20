@@ -4,7 +4,7 @@ set -euo pipefail
 DEST_DIR="${HOME}/.themes/Retro95-Dark"
 ICON_DEST_DIR="${HOME}/.icons/Retro95-Dark"
 FONT_DIR="${HOME}/.local/share/fonts"
-FIXEDSYS_FILE="FSEX302.ttf"
+FIXEDSYS_FILE="Fixedsys Excelsior.ttf"
 
 case "${1-}" in
   "" )
