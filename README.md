@@ -14,27 +14,15 @@ Retro95-Dark is a dark variant of the classic Windows 95 theme, featuring:
 
 ## Screenshots
 
-### Desktop Overview
-![Desktop Overview](screenshots/desktop-overview.png)
+Retro95-Dark on XFCE: window frames, Thunar, and a terminal.
 
-### Window Manager
-![Window Manager](screenshots/window-manager.png)
-
-### GTK Applications
-![GTK Applications](screenshots/gtk-applications.png)
-
-### File Manager
-![File Manager](screenshots/file-manager.png)
-
-### Settings Panel
-![Settings Panel](screenshots/settings-panel.png)
+![Retro95-Dark on XFCE](screenshots/window-manager.png)
 
 ## Installation
 
-Run the installation script from the Theme directory:
+Run the installation script from the repository root:
 
 ```bash
-cd Theme
 ./install-retro95-dark.sh
 ```
 
@@ -49,7 +37,6 @@ For system-wide installation:
 To remove the theme:
 
 ```bash
-cd Theme
 ./uninstall-retro95-dark.sh
 ```
 
